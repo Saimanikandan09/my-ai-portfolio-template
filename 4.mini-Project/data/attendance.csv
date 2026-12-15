@@ -1,0 +1,91 @@
+student_id,section,subject,classes_held,classes_attended,remaining_classes
+S001,A,DBMS,40,26,20
+S001,A,Operating Systems,36,35,24
+S001,A,Mathematics,44,42,16
+S002,A,DBMS,40,30,20
+S002,A,Operating Systems,36,30,24
+S002,A,Mathematics,44,37,16
+S003,A,DBMS,40,29,20
+S003,A,Operating Systems,36,24,24
+S003,A,Mathematics,44,27,16
+S004,A,DBMS,40,25,20
+S004,A,Operating Systems,36,26,24
+S004,A,Mathematics,44,30,16
+S005,A,DBMS,40,24,20
+S005,A,Operating Systems,36,31,24
+S005,A,Mathematics,44,39,16
+S006,A,DBMS,40,29,20
+S006,A,Operating Systems,36,26,24
+S006,A,Mathematics,44,33,16
+S007,A,DBMS,40,35,20
+S007,A,Operating Systems,36,28,24
+S007,A,Mathematics,44,36,16
+S008,A,DBMS,40,31,20
+S008,A,Operating Systems,36,31,24
+S008,A,Mathematics,44,40,16
+S009,A,DBMS,40,26,20
+S009,A,Operating Systems,36,23,24
+S009,A,Mathematics,44,25,16
+S010,A,DBMS,40,30,20
+S010,A,Operating Systems,36,27,24
+S010,A,Mathematics,44,39,16
+S011,B,DBMS,38,33,22
+S011,B,Computer Networks,32,30,18
+S011,B,Mathematics,42,38,18
+S012,B,DBMS,38,27,22
+S012,B,Computer Networks,32,26,18
+S012,B,Mathematics,42,36,18
+S013,B,DBMS,38,28,22
+S013,B,Computer Networks,32,22,18
+S013,B,Mathematics,42,31,18
+S014,B,DBMS,38,30,22
+S014,B,Computer Networks,32,26,18
+S014,B,Mathematics,42,36,18
+S015,B,DBMS,38,24,22
+S015,B,Computer Networks,32,19,18
+S015,B,Mathematics,42,29,18
+S016,B,DBMS,38,32,22
+S016,B,Computer Networks,32,29,18
+S016,B,Mathematics,42,38,18
+S017,B,DBMS,38,24,22
+S017,B,Computer Networks,32,23,18
+S017,B,Mathematics,42,26,18
+S018,B,DBMS,38,22,22
+S018,B,Computer Networks,32,20,18
+S018,B,Mathematics,42,30,18
+S019,B,DBMS,38,33,22
+S019,B,Computer Networks,32,30,18
+S019,B,Mathematics,42,40,18
+S020,B,DBMS,38,37,22
+S020,B,Computer Networks,32,32,18
+S020,B,Mathematics,42,41,18
+S021,C,Operating Systems,40,22,8
+S021,C,Computer Networks,48,45,12
+S021,C,Career Skills,0,0,20
+S022,C,Operating Systems,40,26,8
+S022,C,Computer Networks,48,34,12
+S022,C,Career Skills,0,0,20
+S023,C,Operating Systems,40,37,8
+S023,C,Computer Networks,48,40,12
+S023,C,Career Skills,0,0,20
+S024,C,Operating Systems,40,39,8
+S024,C,Computer Networks,48,48,12
+S024,C,Career Skills,0,0,20
+S025,C,Operating Systems,40,34,8
+S025,C,Computer Networks,48,39,12
+S025,C,Career Skills,0,0,20
+S026,C,Operating Systems,40,30,8
+S026,C,Computer Networks,48,39,12
+S026,C,Career Skills,0,0,20
+S027,C,Operating Systems,40,36,8
+S027,C,Computer Networks,48,46,12
+S027,C,Career Skills,0,0,20
+S028,C,Operating Systems,40,38,8
+S028,C,Computer Networks,48,47,12
+S028,C,Career Skills,0,0,20
+S029,C,Operating Systems,40,26,8
+S029,C,Computer Networks,48,30,12
+S029,C,Career Skills,0,0,20
+S030,C,Operating Systems,40,34,8
+S030,C,Computer Networks,48,38,12
+S030,C,Career Skills,0,0,20
