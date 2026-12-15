@@ -2,7 +2,7 @@
 
 A Streamlit app for class advisors. Upload an attendance CSV to see who is below 75%, how many classes each student needs, and a ready-to-read message for the student and the parent.
 
-**Live app:** _add your Streamlit Community Cloud link here_
+**Live app:** _https://my-ai-portfolio-template-j5xkaxkchcqvbtd3wrpzkg.streamlit.app/
 
 ## Problem and dataset source
 
